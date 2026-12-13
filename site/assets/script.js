@@ -14,7 +14,7 @@ const SITE = {
   // Leave web3formsKey empty and the form opens WhatsApp with the request pre-filled.
   // Paste a free access key from https://web3forms.com (sent to the company email) to
   // have the form deliver straight to the inbox instead.
-  web3formsKey: ''
+  web3formsKey: '956dc4d1-423c-415a-8958-867d07c94ff5'   // quote requests are emailed to info@omangerman.com
 };
 
 /* ------------------ helpers ------------------ */
