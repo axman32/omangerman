@@ -7,10 +7,11 @@ One-page English website for Oman German (AAC blocks, lintels, roof slabs, wall 
 - Product text is at the bottom of `site/index.html` in `<template id="tpl-...">` blocks.
 - Photos are in `site/assets/img/` (cut from the old catalogues; replace with the same file names).
 
-## Cloudflare settings (Workers & Pages > Connect to Git)
-- Production branch: `main`
-- Build command: none (leave empty)
-- Build output directory: `site`
+## Cloudflare settings (Workers & Pages > Create application > GitHub)
+- Repository: `omangerman`, branch `main`
+- Build command: leave empty
+- Deploy command: `npx wrangler deploy` (the default)
+- `wrangler.jsonc` at the top of the repo tells Cloudflare to publish the `site` folder
 
 ## Version points
 Each saved version is a Git commit; named releases are tags (`v1` = first iteration for client review).

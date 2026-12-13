@@ -1,0 +1,8 @@
+{
+  // Cloudflare static-site config: publishes everything inside the "site" folder
+  "name": "omangerman",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./site"
+  }
+}
