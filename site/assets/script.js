@@ -3,10 +3,10 @@
    >>> EDIT THE SETTINGS BELOW — everything else updates itself <<<
    ========================================================= */
 const SITE = {
-  // Contact details (PLACEHOLDERS — replace with the real ones)
-  phoneDisplay: '+968 0000 0000',
-  phoneTel:     '+96800000000',      // digits with country code, used for tap-to-call
-  whatsapp:     '96800000000',       // digits only, country code first, no + sign
+  // Contact details (phone/WhatsApp updated; email and address still to be confirmed)
+  phoneDisplay: '+968 9603 1963',
+  phoneTel:     '+96896031963',      // digits with country code, used for tap-to-call
+  whatsapp:     '96896031963',       // digits only, country code first, no + sign
   email:        'info@omangerman.com',
   address:      'Sohar Industrial Estate, Sultanate of Oman',
 
